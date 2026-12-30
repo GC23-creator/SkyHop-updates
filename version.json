@@ -1,0 +1,151 @@
+{
+ "n": 36,
+ "shell": 1,
+ "files": {
+  "avatars.js": {
+   "h": "d7d69ca787b15dd252572aaf2e9a165e93543bc68b2b8224dc39212c7868a59e",
+   "s": 1241,
+   "z": 565
+  },
+  "avatars/PUT-AVATARS-HERE.txt": {
+   "h": "8e4bf0ec73d04ebf5596b10670ec31ffc2f63216f27492876dfd6bc06bcf8021",
+   "s": 82,
+   "z": 91
+  },
+  "board.js": {
+   "h": "447ce9c0e1a285653c8941e8d2c252228d6f1c0e8ff6ebf025aeb4c31d4907d0",
+   "s": 454,
+   "z": 387
+  },
+  "cliffs.js": {
+   "h": "17dad2cf3312ced3e431adbb0fe747e1711e0e1eeb286379b841e18d070ec2d1",
+   "s": 364995,
+   "z": 200982
+  },
+  "env.js": {
+   "h": "99085463fd35c146334b18d942d48d057a2d2fda4a69c42d2bbe2ee237a8f608",
+   "s": 1002480,
+   "z": 511864
+  },
+  "gal.js": {
+   "h": "354cde42def35eb91af2a0f986726b2dd94ce329bfb70b4650fde4aa6bdb618a",
+   "s": 1421459,
+   "z": 1098395
+  },
+  "game.js": {
+   "h": "e359a1ed1af858b45f7126f15d0826f3a8874a2d5268b86ac61172c1cb0fdd59",
+   "s": 1446734,
+   "z": 562053
+  },
+  "ghosts.js": {
+   "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
+   "s": 248717,
+   "z": 133282
+  },
+  "hd.js": {
+   "h": "e2855dae00320f07da8dd6748e30844ec686cac682299d27eeab944c1e3361f6",
+   "s": 11886439,
+   "z": 8574923
+  },
+  "hd2.js": {
+   "h": "6ca03edb9ebab964d898a9e4c17148d66be29b0c7e1edfc548eb7a649ea200a0",
+   "s": 9574156,
+   "z": 7409337
+  },
+  "hero.js": {
+   "h": "2d34796b66124a7a64c4ad537a2a573bd7f07e4fe330b5c6d5c24bbdeb016c0c",
+   "s": 57450,
+   "z": 20940
+  },
+  "hf.js": {
+   "h": "e325caf6772375d55494fae567f3e6d2e876a6a6a72617ad216757ca57b237c8",
+   "s": 2515698,
+   "z": 1942956
+  },
+  "index.html": {
+   "h": "8eb80037e75311f7a6964aa7b1a2c844b10d5f66afb757231525aca24a9d36d0",
+   "s": 161574,
+   "z": 37125
+  },
+  "lib/ANTON-LICENSE.txt": {
+   "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+   "s": 4484,
+   "z": 2008
+  },
+  "lib/FONT-LICENSE.txt": {
+   "h": "61be7c29f4835e2be7243db12213d75d53ff028f29f4b493212a1688b1d3a1ba",
+   "s": 4418,
+   "z": 1970
+  },
+  "lib/GLTFLoader.js": {
+   "h": "5c15967ba830918a9caea6338712c994c354bccd4edc4569bde411c3ec06a3e6",
+   "s": 96550,
+   "z": 21909
+  },
+  "lib/THREE-LICENSE.txt": {
+   "h": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f",
+   "s": 1081,
+   "z": 660
+  },
+  "lib/three.min.js": {
+   "h": "c0ae28472cb67fe34a27895620f3321d815d98fd6ea24596fa6fd07330085140",
+   "s": 603522,
+   "z": 149382
+  },
+  "light.js": {
+   "h": "6ce8e96da76655360aac85e6fa07d4f509b700b58853f4c93312686706134822",
+   "s": 18564,
+   "z": 7795
+  },
+  "mo.js": {
+   "h": "327bd7f21e2525610d993bb669d7a7d25d8793820d8f720cd8d1e3780dfe47d3",
+   "s": 309147,
+   "z": 230327
+  },
+  "mount.js": {
+   "h": "77366462c70edda915dd9b43de0944717c3988c1bc96f1af7c97ef9dedc57920",
+   "s": 333568,
+   "z": 180073
+  },
+  "pst.js": {
+   "h": "f6b8218398a0d0a029d880c8fbdea4f7a1d25f247d1c74add8d7c15f9d79a4e3",
+   "s": 17813441,
+   "z": 13365242
+  },
+  "pty.js": {
+   "h": "5129366fc89c5808781b2436becc33abb4f0bf7f12a627eebe931a8b731be3dd",
+   "s": 2691485,
+   "z": 2082187
+  },
+  "pvp.js": {
+   "h": "910d7393456747b6cd091be85339016f78e9954145ce2803aede49ca8c6dee43",
+   "s": 266612,
+   "z": 205013
+  },
+  "snd.js": {
+   "h": "287a7c58ca13f52159b778f9ba46c2a7caf14b875ebeb0efa79ac514c279db4b",
+   "s": 2707754,
+   "z": 2059645
+  },
+  "sounds.txt": {
+   "h": "6a31eb978821658fc80dd1765775b3841882dbbf217b06bb62872e30920b07fd",
+   "s": 1359,
+   "z": 744
+  },
+  "surf.js": {
+   "h": "3197a15f87e3a786654110f66980cd4287a64feede1021da7bc04892de5fa710",
+   "s": 4519925,
+   "z": 3468207
+  },
+  "title.js": {
+   "h": "38054d6fb3bdaf388e8a118981f2c7dc53f83f2fd3a542ed2b7fbaa4b296e8d3",
+   "s": 854168,
+   "z": 504562
+  },
+  "uikit.js": {
+   "h": "60412f075f1519506b9dd436d2aa4a9bd322767505ec53bc69b24a68359a6044",
+   "s": 265689,
+   "z": 203751
+  }
+ }
+}
