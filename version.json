@@ -1,5 +1,5 @@
 {
- "n": 53,
+ "n": 54,
  "shell": 1,
  "files": {
   "avatars.js": {
@@ -43,9 +43,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "18ad21bd8e2de7d91c83037dc3727b477dd5051e24c6da0125bcbfd3ae022ea4",
-   "s": 1870077,
-   "z": 758573
+   "h": "1bdbd0ffaa88e10781000c768db203dbc3f8f0136e9eeab71aa1b0c4f4ec5616",
+   "s": 1870761,
+   "z": 758859
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -83,7 +83,7 @@
    "z": 9839586
   },
   "index.html": {
-   "h": "4df3f9db6665831608213b2e201d0e1f7f45e2f2c487f212c29bede4424b1200",
+   "h": "cc9cecdce64715aeecb09c80bccf72252160db998b2440efbabf7f07807d0b95",
    "s": 282434,
    "z": 92833
   },
