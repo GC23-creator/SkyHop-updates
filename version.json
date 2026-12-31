@@ -1,5 +1,5 @@
 {
- "n": 45,
+ "n": 46,
  "shell": 1,
  "files": {
   "avatars.js": {
@@ -33,9 +33,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "65f077602b118190a5d83bb2f5e5778bea75f9136407e99e041b278850ebbb60",
-   "s": 1559393,
-   "z": 616195
+   "h": "2f827be89ba78c6344ebec687061dc100002ad3d8e5edbcfe58e6363f4f4666d",
+   "s": 1567185,
+   "z": 619046
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -63,9 +63,9 @@
    "z": 1942956
   },
   "index.html": {
-   "h": "77e891b790d8932ce793a4f0cfa99a35d078cce68650130afb7f6b14f49ca6ef",
-   "s": 188552,
-   "z": 43886
+   "h": "518a2e13993cb713559a54dece9efc9a594a0cce7531a328c92d853eb5a57ff5",
+   "s": 191989,
+   "z": 44642
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
