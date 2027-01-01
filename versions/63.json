@@ -1,5 +1,5 @@
 {
- "n": 61,
+ "n": 63,
  "shell": 1,
  "files": {
   "ann.js": {
@@ -48,9 +48,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "dafe53cea4142348d93868515a4f23c0e315ec34a95fd134915a4b86e6bdff5f",
-   "s": 2491545,
-   "z": 1065871
+   "h": "bfaef858e46591a5b3f1125c83339276b4a24776e1f1e20370325a46db762371",
+   "s": 2337254,
+   "z": 1041998
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -88,9 +88,9 @@
    "z": 9839586
   },
   "index.html": {
-   "h": "8ff0b275afe49d388de74519d29ddc2cd95a0fed0d77558f6429528b16b9aa34",
-   "s": 322273,
-   "z": 101461
+   "h": "2ca17894c2d9eca8f2c18b0ed42bf583c02c2ae15fe5ea022bcfbed9a7454173",
+   "s": 331241,
+   "z": 103436
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
@@ -143,9 +143,9 @@
    "z": 7218959
   },
   "pst3.js": {
-   "h": "02a1cdf08e7e7c30c46bf63629f5b2f856e38b09511738b91e5acad8ce156fe6",
-   "s": 2797147,
-   "z": 2093451
+   "h": "097e61c01163766635fff05283fa698cd611cc7c7b3d4c2b1e4230fab5a2c8ac",
+   "s": 2392662,
+   "z": 1792003
   },
   "pty.js": {
    "h": "9c6cc771330a3719fd8140ef045d1b484765f7cbff0c6616951faece24bdad56",
