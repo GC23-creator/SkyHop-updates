@@ -1,5 +1,5 @@
 {
- "n": 52,
+ "n": 54,
  "shell": 1,
  "files": {
   "avatars.js": {
@@ -43,9 +43,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "b8d8354285c28f1c5c130372e2de75dc3d73f2311dd4b75fe43970efc9390629",
-   "s": 1833324,
-   "z": 744051
+   "h": "1bdbd0ffaa88e10781000c768db203dbc3f8f0136e9eeab71aa1b0c4f4ec5616",
+   "s": 1870761,
+   "z": 758859
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -77,10 +77,15 @@
    "s": 7352391,
    "z": 5352277
   },
+  "home2.js": {
+   "h": "6a03e06386751e90a17c66d8dfb3aadca6852c15d51ce81f3e5bcbc2bf912e24",
+   "s": 13318064,
+   "z": 9839586
+  },
   "index.html": {
-   "h": "416c0b01d4b52ec582323d85e534c3e0c231cf5cd0f4b8fe6db24bd345197d3a",
-   "s": 269824,
-   "z": 89763
+   "h": "cc9cecdce64715aeecb09c80bccf72252160db998b2440efbabf7f07807d0b95",
+   "s": 282434,
+   "z": 92833
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
@@ -163,9 +168,9 @@
    "z": 504562
   },
   "uikit.js": {
-   "h": "60412f075f1519506b9dd436d2aa4a9bd322767505ec53bc69b24a68359a6044",
-   "s": 265689,
-   "z": 203751
+   "h": "5130a1497613bdc22c5bf31b14d15a65aea7a51bb5342263da8d53d29fea9bbd",
+   "s": 407610,
+   "z": 312984
   }
  }
 }

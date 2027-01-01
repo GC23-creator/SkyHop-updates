@@ -1,7 +1,12 @@
 {
- "n": 54,
+ "n": 55,
  "shell": 1,
  "files": {
+  "ann.js": {
+   "h": "f8ba881d5d4d00144539bf0631771327881237ee5406be03fd2321837bebb16c",
+   "s": 869509,
+   "z": 660627
+  },
   "avatars.js": {
    "h": "d7d69ca787b15dd252572aaf2e9a165e93543bc68b2b8224dc39212c7868a59e",
    "s": 1241,
@@ -43,9 +48,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "1bdbd0ffaa88e10781000c768db203dbc3f8f0136e9eeab71aa1b0c4f4ec5616",
-   "s": 1870761,
-   "z": 758859
+   "h": "263d839275204cf88c5e1e3afef7d633081c0d5eccd8645a5e3b034529b223b6",
+   "s": 1934347,
+   "z": 784599
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -83,9 +88,9 @@
    "z": 9839586
   },
   "index.html": {
-   "h": "cc9cecdce64715aeecb09c80bccf72252160db998b2440efbabf7f07807d0b95",
-   "s": 282434,
-   "z": 92833
+   "h": "e4300c99868bd244aabe316797a217f572c351ee4b8a154b40b9b5b0a2ab5794",
+   "s": 305196,
+   "z": 97342
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
@@ -153,9 +158,9 @@
    "z": 2059645
   },
   "sounds.txt": {
-   "h": "6a31eb978821658fc80dd1765775b3841882dbbf217b06bb62872e30920b07fd",
-   "s": 1359,
-   "z": 744
+   "h": "21f281ccd7166bba975ffae2a43307d1cff6d888035bfc40eb0f0ccb28b7f8ef",
+   "s": 1524,
+   "z": 822
   },
   "surf.js": {
    "h": "3197a15f87e3a786654110f66980cd4287a64feede1021da7bc04892de5fa710",
@@ -168,9 +173,9 @@
    "z": 504562
   },
   "uikit.js": {
-   "h": "5130a1497613bdc22c5bf31b14d15a65aea7a51bb5342263da8d53d29fea9bbd",
-   "s": 407610,
-   "z": 312984
+   "h": "2134599046f89b5cc1d56aedd5220ded0d7cbde4f4886d61b6e4660cd855bd89",
+   "s": 526893,
+   "z": 404744
   }
  }
 }
