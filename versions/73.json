@@ -1,5 +1,5 @@
 {
- "n": 71,
+ "n": 73,
  "shell": 1,
  "files": {
   "ann.js": {
@@ -58,9 +58,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "248ab24693dba17103367e5be5c2219885629cf8f4f7570ee1174777d5452ba7",
-   "s": 2959993,
-   "z": 1358740
+   "h": "013ae9e620b535ee11434fde173dc3dafaeddb72feb1f0cfb9c164f9800fc9cf",
+   "s": 3007105,
+   "z": 1378462
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -103,9 +103,9 @@
    "z": 1231026
   },
   "index.html": {
-   "h": "0ee26333e18fb6a55692457b3c55379702aa6cacc757e2f660b02f46da2263b2",
-   "s": 358774,
-   "z": 110283
+   "h": "84365c03d24541a242d618bf6109f8c4ec4ebce5a42a98e97ec6472784338231",
+   "s": 367358,
+   "z": 112445
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
@@ -173,9 +173,9 @@
    "z": 205013
   },
   "snd.js": {
-   "h": "287a7c58ca13f52159b778f9ba46c2a7caf14b875ebeb0efa79ac514c279db4b",
-   "s": 2707754,
-   "z": 2059645
+   "h": "a8d67e9f072a4fc4fb1ea8368ee89d36dc114b8db90908635ad2106c98ad22c1",
+   "s": 3006781,
+   "z": 2290210
   },
   "sounds.txt": {
    "h": "21f281ccd7166bba975ffae2a43307d1cff6d888035bfc40eb0f0ccb28b7f8ef",
