@@ -1,5 +1,5 @@
 {
- "n": 75,
+ "n": 77,
  "shell": 1,
  "files": {
   "ann.js": {
@@ -58,9 +58,9 @@
    "z": 1098395
   },
   "game.js": {
-   "h": "bf8db161daeda6dd9b6bc912ff20aead5cadd47870399ec7ed4f2d1032ba4a71",
-   "s": 3074578,
-   "z": 1404712
+   "h": "fb1e56725f7ffad8515c48a8068f091ab6409d83390abd63cc2732890df91a61",
+   "s": 3179965,
+   "z": 1448404
   },
   "ghosts.js": {
    "h": "1fd857bde602a5538558a31865c5814bcd90643a33c9a0d51ed6a3f2f827fbec",
@@ -78,9 +78,9 @@
    "z": 7409337
   },
   "hero.js": {
-   "h": "efb10fd7a3d885241cc0c1a1322143313ac4ff9cd8211bbdd71f202fdb599c4c",
-   "s": 59621,
-   "z": 21718
+   "h": "005b0132de2e2797b838ff10c939c0490f1c57f886a80fab6e6c60822cb4b318",
+   "s": 60387,
+   "z": 21978
   },
   "hf.js": {
    "h": "e325caf6772375d55494fae567f3e6d2e876a6a6a72617ad216757ca57b237c8",
@@ -103,9 +103,9 @@
    "z": 1231026
   },
   "index.html": {
-   "h": "e2b94371d7e588b2b4019fecc3056e74060785fcf16bc0e2a5863876bd692c30",
-   "s": 366173,
-   "z": 112079
+   "h": "e7b4fe7b978fc1dedbf4d0bdf5b52d0f0efd80555d2114b9583378e477697a4d",
+   "s": 367893,
+   "z": 112328
   },
   "lib/ANTON-LICENSE.txt": {
    "h": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
@@ -133,9 +133,9 @@
    "z": 153773
   },
   "light.js": {
-   "h": "fae95bc9d1a45c87b7206aef64e0d583a9c415735f54b72c3d320549c320d93d",
-   "s": 25815,
-   "z": 10448
+   "h": "0875e891b290dd7556f1b9026fad8ba4c564eb3ecf10ddb7fddf3a09254292fb",
+   "s": 25856,
+   "z": 10464
   },
   "mo.js": {
    "h": "ffe70af8a9ddbd3efecc286340b8c2079a91f504cf2756537310ae9a68da5411",
